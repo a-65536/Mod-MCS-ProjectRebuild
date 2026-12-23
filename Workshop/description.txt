@@ -5,13 +5,13 @@
 [h1]新增神通[/h1]
 [i]（下列图片均为金丹期效果）[/i]
 
-[img]https://i.postimg.cc/HndLxQTV/zhu-xian-jian-zhen.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/诛仙剑阵.png[/img]
 
-[img]https://i.postimg.cc/J0MhnbR0/wo-xuan-zao-hua.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/斡旋造化.png[/img]
 
-[img]https://i.postimg.cc/dVxDBk9F/hun-yuan-yi-qi-jue.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/混元一气诀.png[/img]
 
-[img]https://i.postimg.cc/Dy5SSYJf/dun-qu-de-yi.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/遁去的一.png[/img]
 
 碎剑诀（预览图施工ing）
 品级：地阶下
