@@ -12,7 +12,9 @@
 		3
 	],
 	"Affix":[],
-	"Affix2":[],
+	"Affix2":[
+		66
+	],
 	"descr":"【后继无力】驱动一次【诛仙剑阵】",
 	"TuJiandescr":"#c449491【<hy t=后继无力 l=2_101_5_66 fhc=#e86524 ul=1>】#n驱动一次【诛仙剑阵】",
 	"AttackType":[

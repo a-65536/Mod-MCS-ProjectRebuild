@@ -1,0 +1,20 @@
+{
+	"buffid":65536003,
+	"BuffIcon":65536003,
+	"skillEffect":"fx_Summoner_o",
+	"name":"遁去的一",
+	"Affix":[],
+	"bufftype":0,
+	"seid":[
+		31
+	],
+	"descr":"下回合受到致死伤害时，生命值降低为1，并立即结束敌方回合",
+	"trigger":28,
+	"removeTrigger":6,
+	"script":"Buff",
+	"looptime":1,
+	"totaltime":1,
+	"BuffType":0,
+	"isHide":0,
+	"ShowOnlyOne":1
+}
