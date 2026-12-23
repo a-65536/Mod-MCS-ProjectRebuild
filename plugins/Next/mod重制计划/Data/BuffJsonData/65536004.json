@@ -1,0 +1,20 @@
+{
+	"buffid":65536004,
+	"BuffIcon":0,
+	"skillEffect":"fx_Summoner_o",
+	"name":"遁去·免疫",
+	"Affix":[],
+	"bufftype":0,
+	"seid":[
+		84
+	],
+	"descr":"免疫所有正伤害，持续到玩家本次回合结束",
+	"trigger":7,
+	"removeTrigger":4,
+	"script":"Buff",
+	"looptime":1,
+	"totaltime":1,
+	"BuffType":0,
+	"isHide":1,
+	"ShowOnlyOne":1
+}

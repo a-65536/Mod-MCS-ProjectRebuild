@@ -1,0 +1,37 @@
+{
+	"id":65536102,
+	"ItemIcon":1162,
+	"maxNum":1,
+	"name":"灵剑",
+	"FaBaoType":"jian_7",
+	"Affix":[],
+	"TuJianType":0,
+	"ShopType":99,
+	"ItemFlag":[
+		12007,
+		1,
+		102
+	],
+	"WuWeiType":0,
+	"ShuXingType":0,
+	"type":0,
+	"quality":2,
+	"typePinJie":2,
+	"StuTime":0,
+	"seid":[
+		2
+	],
+	"vagueType":0,
+	"price":0,
+	"desc":"造成18点剑系伤害",
+	"desc2":"以灵力临时凝聚的灵剑。",
+	"CanSale":0,
+	"DanDu":0,
+	"CanUse":0,
+	"NPCCanUse":0,
+	"yaoZhi1":0,
+	"yaoZhi2":0,
+	"yaoZhi3":0,
+	"ShuaXin":0,
+	"wuDao":[]
+}

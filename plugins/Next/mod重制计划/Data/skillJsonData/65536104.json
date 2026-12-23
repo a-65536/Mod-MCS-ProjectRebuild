@@ -1,0 +1,35 @@
+{
+	"id":65536104,
+	"Skill_ID":65536104,
+	"Skill_Lv":1,
+	"skillEffect":"Fire1",
+	"Skill_Type":9,
+	"name":"灵剑",
+	"qingjiaotype":7,
+	"seid":[
+		29
+	],
+	"Affix":[],
+	"Affix2":[],
+	"descr":"造成60点剑系伤害",
+	"TuJiandescr":"造成60点剑系伤害",
+	"AttackType":[
+		7
+	],
+	"script":"SkillAttack",
+	"HP":60,
+	"speed":0,
+	"icon":65536104,
+	"Skill_DisplayType":0,
+	"skill_SameCastNum":[],
+	"skill_CastType":[],
+	"skill_Cast":[],
+	"Skill_LV":1,
+	"typePinJie":1,
+	"DF":0,
+	"TuJianType":0,
+	"Skill_Open":1,
+	"Skill_castTime":1,
+	"canUseDistMax":30,
+	"CD":10000
+}
