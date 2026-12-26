@@ -18,7 +18,6 @@
 [i]（我给诛仙剑的五把剑加了黑名单不会参与判定，所以不用担心神秘铁剑碎掉了）[/i]
 [i]（此外设置里也可以调只让玩家炼的武器或者某个品质以下的武器参与判定）[/i]
 
-
 [img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/拟剑.png[/img]
 
 [img]https://raw.githubusercontent.com/a-65536/Mod-MCS-ProjectRebuild/refs/heads/main/Workshop/pictures/奇门化劫阵.png[/img]
